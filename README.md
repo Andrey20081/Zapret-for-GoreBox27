@@ -6,4 +6,4 @@
 
 > [!IMPORTANT]
 > **Авторство:**
-> Я **не являюсь** создателем Zapret. Репозиторий создан для удобства игроков на основе проекта [Flowseal/zapret-discord-youtube](https://github.com/flowseal/zapret-discord-youtube) и оригинального [bol-van/zapret](https://github.com). Все права принадлежат оригинальным разработчикам.
+> Я **не являюсь** создателем Zapret. Репозиторий создан для удобства игроков на основе проекта [Flowseal/zapret-discord-youtube](https://github.com/flowseal/zapret-discord-youtube) и оригинального [bol-van/zapret](https://github.com/bol-van/zapret). Все права принадлежат оригинальным разработчикам.
