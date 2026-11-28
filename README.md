@@ -1,2 +1,9 @@
-# Zapret-for-GoreBox27
-Запрет для GoreBox27/
+# Zapret для починки Мастерской в GoreBox 27
+
+Сборка на базе **Zapret** для восстановления работы Мастерской Steam в **GoreBox 27**.
+
+> Сделано специально для руководства в Steam **by Vasya Vasilich**.
+
+> [!IMPORTANT]
+> **Авторство:**
+> Я **не являюсь** создателем Zapret. Репозиторий создан для удобства игроков на основе проекта [Flowseal/zapret-discord-youtube](https://github.com) и оригинального [bol-van/zapret](https://github.com). Все права принадлежат оригинальным разработчикам.
