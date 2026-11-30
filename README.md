@@ -2,7 +2,7 @@
 
 Сборка на базе **Zapret** для восстановления работы Мастерской в **GoreBox 27**.
 
-> Сделано специально для руководства в Steam **by Vasya Vasilich**.
+> Сделано специально для руководства в Steam **by Vasya Vasilich**. [Руководство](https://steamcommunity.com/sharedfiles/filedetails/?id=3847312148)
 
 > [!IMPORTANT]
 > **Авторство:**
